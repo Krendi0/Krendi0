@@ -11,7 +11,7 @@
   </p>
 
   <h3>
-    <p>Developer from Russia <img src="https://media1.tenor.com/m/srYv9s6g9SoAAAAC/russia-flag-gif.gif" height="16"/> — Rust & Python</p>
+    <p>Developer from Russia <img src="https://media1.tenor.com/m/srYv9s6g9SoAAAAC/russia-flag-gif.gif" height="16"/> - Rust & Python</p>
     <p>• Currently building a <b>Terraria-inspired 2D sandbox game in Rust</b> 🦀</p>
     <p>• Pure Rust core (simulation, physics, lighting, 32×32 SoA chunks, worldgen) + <b>Bevy</b> frontend (render, UI, audio)</p>
     <p>• Multiplayer-first architecture: authoritative server (embedded loopback for singleplayer + dedicated server via <b>renet</b>)</p>
